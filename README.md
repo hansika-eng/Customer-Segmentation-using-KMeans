@@ -73,12 +73,7 @@ Customer-Segmentation-KMeans/
 ├── dataset/
 │   └── Mall_Customers.csv
 │
-├── images/
-│   ├── elbow_method.png
-│   └── customer_clusters.png
-│
 ├── customer_segmentation.ipynb
-├── customer_segmentation.py
 ├── clustered_customers.csv
 ├── requirements.txt
 ├── README.md
